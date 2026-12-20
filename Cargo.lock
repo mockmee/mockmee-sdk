@@ -665,7 +665,7 @@ dependencies = [
 [[package]]
 name = "mockmee-receipt"
 version = "0.1.0"
-source = "git+https://github.com/Al-User12/mockmee-packages.git?rev=b5e9b96b185105465eb71aa7587cfc820f03a203#b5e9b96b185105465eb71aa7587cfc820f03a203"
+source = "git+https://github.com/mockmee/mockmee-packages.git?rev=b5e9b96b185105465eb71aa7587cfc820f03a203#b5e9b96b185105465eb71aa7587cfc820f03a203"
 dependencies = [
  "ed25519-dalek",
  "hex",
@@ -690,7 +690,7 @@ dependencies = [
 [[package]]
 name = "mockmee-zcash"
 version = "0.1.0"
-source = "git+https://github.com/Al-User12/mockmee-packages.git?rev=b5e9b96b185105465eb71aa7587cfc820f03a203#b5e9b96b185105465eb71aa7587cfc820f03a203"
+source = "git+https://github.com/mockmee/mockmee-packages.git?rev=b5e9b96b185105465eb71aa7587cfc820f03a203#b5e9b96b185105465eb71aa7587cfc820f03a203"
 dependencies = [
  "thiserror",
  "zcash_address",

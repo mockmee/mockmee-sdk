@@ -1,6 +1,6 @@
 # Mockmee SDK
 
-Rust SDK and `mockmee` CLI for verifying receipts produced by the [Mockmee Go backend](https://github.com/Al-User12/mockmee-backend). The SDK can validate a downloaded JSON file offline, retrieve and verify a private receipt, and check a ZIP-321 testnet invoice. It depends on [Mockmee Packages](https://github.com/Al-User12/mockmee-packages) at the Git revision pinned in `Cargo.toml`.
+Rust SDK and `mockmee` CLI for verifying receipts produced by the [Mockmee Go backend](https://github.com/mockmee/mockmee-backend). The SDK can validate a downloaded JSON file offline, retrieve and verify a private receipt, and check a ZIP-321 testnet invoice. It depends on [Mockmee Packages](https://github.com/mockmee/mockmee-packages) at the Git revision pinned in `Cargo.toml`.
 
 ## Build and install
 
