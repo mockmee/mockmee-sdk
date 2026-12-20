@@ -1,0 +1,18 @@
+[package]
+name = "mockmee-sdk"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "mockmee"
+path = "src/main.rs"
+
+[dependencies]
+mockmee-receipt = { git = "https://github.com/Al-User12/mockmee-packages.git", rev = "b5e9b96b185105465eb71aa7587cfc820f03a203" }
+mockmee-zcash = { git = "https://github.com/Al-User12/mockmee-packages.git", rev = "b5e9b96b185105465eb71aa7587cfc820f03a203" }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+hex = "0.4"
+thiserror = "2"
+
+[workspace]
+resolver = "3"
